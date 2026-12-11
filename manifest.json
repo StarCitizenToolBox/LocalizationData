@@ -1,1 +1,115 @@
-"{\n  \"update_time\": \"2026-12-11 18:53\",\n  \"languages\": [\n    {\n      \"name\": \"chinese_(simplified)\",\n      \"localizations\": [\n        {\n          \"enabled\": true,\n          \"branch\": \"main\",\n          \"version\": \"4.10.3(PU)_CN_V0.2\",\n          \"info\": \"[\u6c49\u5316\u7ec4] \u7b80\u4e2d\u5168\u6c49\u5316\",\n          \"note\": \"\u4e34\u65f6\u7248\u3002\u8be5\u7248\u672c\u7531\u661f\u9645\u516c\u6c11\u6c49\u5316\u7ec4\u63d0\u4f9b\uff0c\u7eaf\u4e2d\u6587\u7248\u6c49\u5316\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"cn_search\",\n          \"version\": \"4.10.3(PU)_CN_SEARCH_V0.2\",\n          \"info\": \"[\u6c49\u5316\u7ec4] \u7b80\u4e2d\u5730\u70b9\u53cc\u8bed\u7248\",\n          \"note\": \"\u4e34\u65f6\u7248\u3002\u8be5\u7248\u672c\u7531\u661f\u9645\u516c\u6c11\u6c49\u5316\u7ec4\u63d0\u4f9b\uff0c\u4e3a\u5730\u70b9\u589e\u52a0\u82f1\u6587\u53cc\u8bed\uff0c\u4fbf\u4e8e\u641c\u7d22\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"cn_rsui\",\n          \"version\": \"4.10.3(PU)_CNRSUI_V1\",\n          \"info\": \"[\u793e\u533a] \u7b80\u4e2d\u53cc\u8bed\u589e\u5f3a\u6c49\u5316\",\n          \"note\": \"\u7531 RSUI \u7ea2\u661f\u8054\u5408\u5de5\u4e1a\u8230\u961f\u63d0\u4f9b\u7684\u53cc\u8bed\u4fee\u6539\u7248\u672c \\n\\n\u589e\u52a0\u4e86\u4efb\u52a1\u3001\u7ec4\u4ef6\u7b49\u6e38\u620f\u539f\u672c\u4e0d\u5177\u5907\u7684\u63cf\u8ff0\u6587\u672c\u3002\\n\\n\u5185\u5bb9\u9519\u6f0f\u3001\u5efa\u8bae\u52a0Q\u7fa4\uff1a1011682468\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"cn_e\",\n          \"version\": \"4.10.3(PU)_CNE_V0.2\",\n          \"info\": \"[\u6c49\u5316\u7ec4] \u7b80\u4e2d\u534a\u6c49\u5316\",\n          \"note\": \"\u4e34\u65f6\u7248\u3002\u8be5\u7248\u672c\u7531\u661f\u9645\u516c\u6c11\u6c49\u5316\u7ec4\u63d0\u4f9b\uff0c\u5728\u5168\u6c49\u5316\u7684\u57fa\u7840\u4e0a\u4fdd\u7559\u4e86\u5730\u9762\u540d\u79f0\uff0c\u8f7d\u5177\u540d\u79f0\uff0c\u7269\u54c1\u540d\u79f0\u4e3a\u82f1\u6587\u3002\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"cn_en\",\n          \"version\": \"4.10.3(PU)_CNEN_V0.2\",\n          \"info\": \"[\u6c49\u5316\u7ec4] \u7b80\u4e2d\u53cc\u8bed\u6c49\u5316\",\n          \"note\": \"\u4e34\u65f6\u7248\u3002\u8be5\u7248\u672c\u7531\u661f\u9645\u516c\u6c11\u6c49\u5316\u7ec4\u63d0\u4f9b\uff0c\u63d0\u4f9b\u4e2d\u82f1\u6587\u53cc\u8bed\u663e\u793a\u3002\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"cn_pinyin\",\n          \"version\": \"4.10.3(PU)_CN_PINYIN_V0.2\",\n          \"info\": \"[\u6c49\u5316\u7ec4] \u7b80\u4e2d\u62fc\u97f3\u641c\u7d22\u6c49\u5316\",\n          \"note\": \"\u4e34\u65f6\u7248\u3002\u7531\u661f\u9645\u516c\u6c11\u6c49\u5316\u7ec4\u63d0\u4f9b\uff0c\u4e3a\u5730\u70b9\u540d\u79f0\u589e\u52a0\u4e86\u62fc\u97f3\u9996\u5b57\u6bcd\u540e\u7f00\uff0c\u4fbf\u4e8e\u641c\u7d22\u3002\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"main\",\n          \"version\": \"5.0(PTU)_CN_V1\",\n          \"info\": \"[\u6c49\u5316\u7ec4] \u7b80\u4e2d\u5168\u6c49\u5316\",\n          \"note\": \"\u8be5\u7248\u672c\u7531\u661f\u9645\u516c\u6c11\u6c49\u5316\u7ec4\u63d0\u4f9b\uff0c\u7eaf\u4e2d\u6587\u7248\u6c49\u5316\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"cn_search\",\n          \"version\": \"5.0(PTU)_CN_SEARCH_V1\",\n          \"info\": \"[\u6c49\u5316\u7ec4] \u7b80\u4e2d\u5730\u70b9\u53cc\u8bed\u7248\",\n          \"note\": \"\u8be5\u7248\u672c\u7531\u661f\u9645\u516c\u6c11\u6c49\u5316\u7ec4\u63d0\u4f9b\uff0c\u4e3a\u5730\u70b9\u589e\u52a0\u82f1\u6587\u53cc\u8bed\uff0c\u4fbf\u4e8e\u641c\u7d22\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"cn_rsui\",\n          \"version\": \"5.0(PTU)_CNRSUI_V3\",\n          \"info\": \"[\u793e\u533a] \u7b80\u4e2d\u53cc\u8bed\u589e\u5f3a\u6c49\u5316\",\n          \"note\": \"\u7531 RSUI \u7ea2\u661f\u8054\u5408\u5de5\u4e1a\u8230\u961f\u63d0\u4f9b\u7684\u53cc\u8bed\u4fee\u6539\u7248\u672c \\n\\n\u589e\u52a0\u4e86\u4efb\u52a1\u3001\u7ec4\u4ef6\u7b49\u6e38\u620f\u539f\u672c\u4e0d\u5177\u5907\u7684\u63cf\u8ff0\u6587\u672c\u3002\\n\\n\u5185\u5bb9\u9519\u6f0f\u3001\u5efa\u8bae\u52a0Q\u7fa4\uff1a1011682468 \"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"cn_e\",\n          \"version\": \"5.0(PTU)_CNE_V1\",\n          \"info\": \"[\u6c49\u5316\u7ec4] \u7b80\u4e2d\u534a\u6c49\u5316\",\n          \"note\": \"\u8be5\u7248\u672c\u7531\u661f\u9645\u516c\u6c11\u6c49\u5316\u7ec4\u63d0\u4f9b\uff0c\u5728\u5168\u6c49\u5316\u7684\u57fa\u7840\u4e0a\u4fdd\u7559\u4e86\u5730\u9762\u540d\u79f0\uff0c\u8f7d\u5177\u540d\u79f0\uff0c\u7269\u54c1\u540d\u79f0\u4e3a\u82f1\u6587\u3002\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"cn_en\",\n          \"version\": \"5.0(PTU)_CNEN_V1\",\n          \"info\": \"[\u6c49\u5316\u7ec4] \u7b80\u4e2d\u53cc\u8bed\u6c49\u5316\",\n          \"note\": \"\u8be5\u7248\u672c\u7531\u661f\u9645\u516c\u6c11\u6c49\u5316\u7ec4\u63d0\u4f9b\uff0c\u63d0\u4f9b\u4e2d\u82f1\u6587\u53cc\u8bed\u663e\u793a\u3002\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"cn_pinyin\",\n          \"version\": \"5.0(PTU)_CN_PINYIN_V1\",\n          \"info\": \"[\u6c49\u5316\u7ec4] \u7b80\u4e2d\u62fc\u97f3\u641c\u7d22\u6c49\u5316\",\n          \"note\": \"\u7531\u661f\u9645\u516c\u6c11\u6c49\u5316\u7ec4\u63d0\u4f9b\uff0c\u4e3a\u5730\u70b9\u540d\u79f0\u589e\u52a0\u4e86\u62fc\u97f3\u9996\u5b57\u6bcd\u540e\u7f00\uff0c\u4fbf\u4e8e\u641c\u7d22\u3002\"\n        }\n      ]\n    },\n    {\n      \"name\": \"chinese_(traditional)\",\n      \"localizations\": [\n        {\n          \"enabled\": true,\n          \"branch\": \"tw\",\n          \"version\": \"4.10.0(PU)_TW_V1\",\n          \"info\": \"\u7e41\u9ad4\u4e2d\u6587\u672c\u5730\u5316\uff08TW\uff09\",\n          \"note\": \"\u661f\u969b\u516c\u6c11\u7e41\u9ad4\u4e2d\u6587\u53f0\u7063\u672c\u5730\u5316\u4fee\u6b63\u7ffb\u8b6f\u8a08\u756b(TCTP) \u63d0\u4f9b\u4e86\u4e00\u500b\u57fa\u65bc\u661f\u969b\u516c\u6c11\u6f22\u5316\u7d44\u7c21\u9ad4\u4e2d\u6587\u7ffb\u8b6f\u7248\u672c\u6240\u7ffb\u8b6f\u7684\u54c1\u8cea\u7a69\u5b9a\u7684\u53f0\u7063\u672c\u5730\u5316\u7e41\u9ad4\u4e2d\u6587\u7248\u672c\uff0c\u4e26\u4e14\u6301\u7e8c\u7a69\u5b9a\u7684\u9032\u884c\u66f4\u65b0\u3002\\n\u6b64\u7248\u672c\u7531 TerenceSyu \u63d0\u4f9b\u3002\"\n        },\n        {\n          \"enabled\": true,\n          \"branch\": \"tw\",\n          \"version\": \"4.8.0(PTU)_TW_V2\",\n          \"info\": \"\u7e41\u9ad4\u4e2d\u6587\u672c\u5730\u5316\uff08TW\uff09\",\n          \"note\": \"\u661f\u969b\u516c\u6c11\u7e41\u9ad4\u4e2d\u6587\u53f0\u7063\u672c\u5730\u5316\u4fee\u6b63\u7ffb\u8b6f\u8a08\u756b(TCTP) \u63d0\u4f9b\u4e86\u4e00\u500b\u57fa\u65bc\u661f\u969b\u516c\u6c11\u6f22\u5316\u7d44\u7c21\u9ad4\u4e2d\u6587\u7ffb\u8b6f\u7248\u672c\u6240\u7ffb\u8b6f\u7684\u54c1\u8cea\u7a69\u5b9a\u7684\u53f0\u7063\u672c\u5730\u5316\u7e41\u9ad4\u4e2d\u6587\u7248\u672c\uff0c\u4e26\u4e14\u6301\u7e8c\u7a69\u5b9a\u7684\u9032\u884c\u66f4\u65b0\u3002\"\n        }\n      ]\n    }\n  ],\n  \"target_api_repo\": \"StarCitizenToolBox/Api\",\n  \"target_api_branch\": \"main\"\n}"
+{
+  "update_time": "2026-12-11 18:53",
+  "languages": [
+    {
+      "name": "chinese_(simplified)",
+      "localizations": [
+        {
+          "enabled": true,
+          "branch": "main",
+          "version": "4.10.3(PU)_CN_V0.2",
+          "info": "[汉化组] 简中全汉化",
+          "note": "临时版。该版本由星际公民汉化组提供，纯中文版汉化"
+        },
+        {
+          "enabled": true,
+          "branch": "cn_search",
+          "version": "4.10.3(PU)_CN_SEARCH_V0.2",
+          "info": "[汉化组] 简中地点双语版",
+          "note": "临时版。该版本由星际公民汉化组提供，为地点增加英文双语，便于搜索"
+        },
+        {
+          "enabled": true,
+          "branch": "cn_rsui",
+          "version": "4.10.3(PU)_CNRSUI_V1",
+          "info": "[社区] 简中双语增强汉化",
+          "note": "由 RSUI 红星联合工业舰队提供的双语修改版本 \n\n增加了任务、组件等游戏原本不具备的描述文本。\n\n内容错漏、建议加Q群：1011682468"
+        },
+        {
+          "enabled": true,
+          "branch": "cn_e",
+          "version": "4.10.3(PU)_CNE_V0.2",
+          "info": "[汉化组] 简中半汉化",
+          "note": "临时版。该版本由星际公民汉化组提供，在全汉化的基础上保留了地面名称，载具名称，物品名称为英文。"
+        },
+        {
+          "enabled": true,
+          "branch": "cn_en",
+          "version": "4.10.3(PU)_CNEN_V0.2",
+          "info": "[汉化组] 简中双语汉化",
+          "note": "临时版。该版本由星际公民汉化组提供，提供中英文双语显示。"
+        },
+        {
+          "enabled": true,
+          "branch": "cn_pinyin",
+          "version": "4.10.3(PU)_CN_PINYIN_V0.2",
+          "info": "[汉化组] 简中拼音搜索汉化",
+          "note": "临时版。由星际公民汉化组提供，为地点名称增加了拼音首字母后缀，便于搜索。"
+        },
+        {
+          "enabled": true,
+          "branch": "main",
+          "version": "5.0(PTU)_CN_V1",
+          "info": "[汉化组] 简中全汉化",
+          "note": "该版本由星际公民汉化组提供，纯中文版汉化"
+        },
+        {
+          "enabled": true,
+          "branch": "cn_search",
+          "version": "5.0(PTU)_CN_SEARCH_V1",
+          "info": "[汉化组] 简中地点双语版",
+          "note": "该版本由星际公民汉化组提供，为地点增加英文双语，便于搜索"
+        },
+        {
+          "enabled": true,
+          "branch": "cn_rsui",
+          "version": "5.0(PTU)_CNRSUI_V3",
+          "info": "[社区] 简中双语增强汉化",
+          "note": "由 RSUI 红星联合工业舰队提供的双语修改版本 \n\n增加了任务、组件等游戏原本不具备的描述文本。\n\n内容错漏、建议加Q群：1011682468 "
+        },
+        {
+          "enabled": true,
+          "branch": "cn_e",
+          "version": "5.0(PTU)_CNE_V1",
+          "info": "[汉化组] 简中半汉化",
+          "note": "该版本由星际公民汉化组提供，在全汉化的基础上保留了地面名称，载具名称，物品名称为英文。"
+        },
+        {
+          "enabled": true,
+          "branch": "cn_en",
+          "version": "5.0(PTU)_CNEN_V1",
+          "info": "[汉化组] 简中双语汉化",
+          "note": "该版本由星际公民汉化组提供，提供中英文双语显示。"
+        },
+        {
+          "enabled": true,
+          "branch": "cn_pinyin",
+          "version": "5.0(PTU)_CN_PINYIN_V1",
+          "info": "[汉化组] 简中拼音搜索汉化",
+          "note": "由星际公民汉化组提供，为地点名称增加了拼音首字母后缀，便于搜索。"
+        }
+      ]
+    },
+    {
+      "name": "chinese_(traditional)",
+      "localizations": [
+        {
+          "enabled": true,
+          "branch": "tw",
+          "version": "4.10.0(PU)_TW_V1",
+          "info": "繁體中文本地化（TW）",
+          "note": "星際公民繁體中文台灣本地化修正翻譯計畫(TCTP) 提供了一個基於星際公民漢化組簡體中文翻譯版本所翻譯的品質穩定的台灣本地化繁體中文版本，並且持續穩定的進行更新。\n此版本由 TerenceSyu 提供。"
+        },
+        {
+          "enabled": true,
+          "branch": "tw",
+          "version": "4.8.0(PTU)_TW_V2",
+          "info": "繁體中文本地化（TW）",
+          "note": "星際公民繁體中文台灣本地化修正翻譯計畫(TCTP) 提供了一個基於星際公民漢化組簡體中文翻譯版本所翻譯的品質穩定的台灣本地化繁體中文版本，並且持續穩定的進行更新。"
+        }
+      ]
+    }
+  ],
+  "target_api_repo": "StarCitizenToolBox/Api",
+  "target_api_branch": "main"
+}
